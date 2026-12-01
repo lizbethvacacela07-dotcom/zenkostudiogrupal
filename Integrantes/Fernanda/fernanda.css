@@ -839,24 +839,6 @@ body {
     display: inline-block;
 }
 
-.regreso-grupal {
-    margin-top: 1.2rem;
-}
-
-.regreso-grupal a {
-    display: inline-block;
-    color: var(--rosa-editorial);
-    text-decoration: none;
-    font-size: 0.95rem;
-    border-bottom: 1px solid var(--rosa-editorial);
-    padding-bottom: 0.15rem;
-}
-
-.regreso-grupal a:hover {
-    color: var(--blanco);
-    border-bottom-color: var(--blanco);
-}
-
 @media (max-width: 920px) {
     .sobre-mi-grid,
     .contenedor-generativo {
