@@ -4,376 +4,332 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio personal de Fernanda León · Diseño gráfico y multimedia en ZENKO STUDIO.">
-    <title>Fernanda León | Portafolio Editorial</title>
+
+    <title>ZENKO STUDIO</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="fernanda.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <!-- CABECERA EDITORIAL Y BARRA DE NAVEGACIÓN -->
-    <header class="cabecera-editorial" id="inicio">
-        <div class="marca-superior anim-entrada">
-            <a href="#inicio" class="titulo-marca">FERNANDA LEÓN</a>
-            <span class="sub-marca">ZENKO STUDIO · MULTIMEDIA</span>
-        </div>
+    <!-- MENU DE NAVEGACION -->
 
-        <nav class="barra-nav-editorial anim-entrada delay-1" aria-label="Navegación principal">
-            <a href="#inicio">inicio</a>
-            <a href="#sobre-mi">sobre mí</a>
-            <a href="#proyectos-personales">proyectos</a>
-            <a href="#espacio-multimedia">multimedia</a>
-            <a href="#laboratorio-generativo">laboratorio</a>
-            <a href="#contacto">contacto</a>
+    <header>
+
+        <!-- Forma blanca y franja vino detrás del logo -->
+        <svg class="forma-logo" viewBox="0 0 660 142" preserveAspectRatio="none" aria-hidden="true">
+            <path fill="#7A1426" d="M560 0 H658 L560 112 C538 134 515 141 470 141 L440 141 Z"/>
+            <path fill="#F4EFEF" d="M0 0 H585 L495 108 C472 134 450 141 410 141 H0 Z"/>
+        </svg>
+
+        <a href="#inicio" class="logo">
+            <span class="logo-icono">
+                <img src="image-Photoroom (93).png" alt="">
+            </span>
+            <span class="logo-texto">
+                <strong>ZENKO</strong>
+                <small>STUDIO</small>
+            </span>
+        </a>
+
+        <nav>
+            <a href="#inicio" class="activo">Inicio</a>
+            <a href="#conocenos">Conócenos</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#equipo">Equipo</a>
+            <a href="#contacto" class="boton-nav">Contacto</a>
         </nav>
 
-        <!-- PORTADA / HERO CON MOVIMIENTO -->
-        <section class="hero-editorial">
-            <div class="capa-foto-hero" data-velocidad="0.18">
-                <img src="../../ojos.jpeg" alt="Retrato editorial de Fernanda León" class="img-hero-editorial">
-                <div class="velo-hero"></div>
-            </div>
-
-            <div class="contenido-hero anim-entrada delay-2">
-                <span class="sello-cursiva flotar-suave">Arte &amp; Visual</span>
-                <h1 class="titular-hero">
-                    <span>IDENTIDAD</span>
-                    <span class="cursiva-centro">y</span>
-                    <span>MOVIMIENTO</span>
-                </h1>
-                <p class="texto-hero">
-                    Diseño gráfico, ilustración y narrativa multimedia dentro de <strong>ZENKO STUDIO</strong>.
-                </p>
-                <a href="#proyectos-personales" class="btn-editorial-rosa">Explorar</a>
-            </div>
-
-            <div class="cinta-movimiento" aria-hidden="true">
-                <div class="pista-cinta">
-                    <span>FERNANDA LEÓN ✦ ZENKO STUDIO ✦ ILUSTRACIÓN ✦ DISEÑO GRÁFICO ✦ ANIMACIÓN ✦</span>
-                    <span>FERNANDA LEÓN ✦ ZENKO STUDIO ✦ ILUSTRACIÓN ✦ DISEÑO GRÁFICO ✦ ANIMACIÓN ✦</span>
-                </div>
-            </div>
-        </section>
     </header>
 
-    <main>
+    <!-- PORTADA CON FOTOS EN MOVIMIENTO -->
 
-        <!-- BLOQUE CLARO: SOBRE MÍ -->
-        <section class="franja-clara" id="sobre-mi">
-            <div class="adorno-radial flotar-lento" aria-hidden="true"></div>
+    <section id="inicio">
 
-            <div class="contenedor-editorial sobre-mi-grid">
-                <div class="columna-miniatura anim-entrada">
-                    <div class="marco-miniatura flotar-suave">
-                        <img src="../../fer.jpeg" alt="Fernanda León en estudio">
+        <div class="carrusel">
+            <div class="diapositivas">
+                <img src="2.jpg" alt="Selección de contenido en pantalla">
+                <img src="3.jpg" alt="Diseño de logo en tableta">
+                <img src="4.jpg" alt="Escritorio de edición de video">
+                <img src="1.jpg" alt="Fotografía con cámara">
+                <img src="3.jpg" alt="" aria-hidden="true">
+            </div>
+        </div>
+
+        <!-- Adornos de las esquinas -->
+        <svg class="adornos" viewBox="0 0 1742 782" preserveAspectRatio="none" aria-hidden="true">
+            <path fill="#6E1020" opacity="0.55" d="M0 175 L330 782 H215 L0 450 Z"/>
+            <path fill="#6E1020" opacity="0.9" d="M0 285 L215 782 H100 L0 640 Z"/>
+            <path fill="#F4EFEF" d="M0 640 C50 685 95 730 132 782 H0 Z"/>
+            <path class="linea" d="M0 190 L225 500"/>
+            <path fill="#6E1020" opacity="0.92" d="M1742 565 V782 H1455 Z"/>
+            <path class="linea" d="M1742 522 L1390 782"/>
+        </svg>
+
+        <div class="portada-texto">
+            <h1>ZENKO <span>STUDIO</span></h1>
+            <p>Diseñamos ideas, creamos <strong>experiencias.</strong></p>
+            <a href="#conocenos" class="boton-portada">
+                Conoce más aquí <span aria-hidden="true">→</span>
+            </a>
+        </div>
+
+    </section>
+
+    <!-- CONOCENOS -->
+
+    <section id="conocenos">
+
+        <div class="contenido">
+
+            <div class="revelar">
+                <span class="etiqueta-seccion">QUIÉNES SOMOS</span>
+                <h1>Conócenos</h1>
+                <p class="intro">Somos ZENKO STUDIO, un estudio creativo de Diseño Multimedia dedicado a transformar ideas en experiencias visuales.</p>
+            </div>
+
+            <!-- HISTORIA -->
+            <div class="historia">
+
+                <div class="historia-fotos revelar">
+                    <img src="4.jpg" alt="Dibujo del logo del zorro en una tableta" class="foto-grande">
+                    <img src="2.jpg" alt="Fotografía con cámara" class="foto-chica">
+                    <span class="sello" lang="ja" title="Zenko">善狐</span>
+                </div>
+
+                <div class="historia-texto revelar">
+                    <span class="etiqueta-seccion">NUESTRA HISTORIA</span>
+                    <h2>Todo empezó con un zorro</h2>
+                    <p>ZENKO STUDIO nació en las aulas, cuando cuatro estudiantes de Diseño Multimedia descubrieron que sus talentos se complementaban: diseño gráfico, ilustración, animación y desarrollo web.</p>
+                    <p>Entre bocetos, entregas y largas noches de edición, surgió la idea de crear un estudio propio. Buscando un nombre, encontramos al <em>zenko</em>, el zorro benévolo de las leyendas japonesas, asociado con la inteligencia y la buena fortuna.</p>
+                    <blockquote>Queremos ser ese zorro para cada marca: un aliado ingenioso que le ayude a brillar.</blockquote>
+                </div>
+
+            </div>
+
+            <!-- CAMINO -->
+            <ol class="camino revelar">
+                <li>
+                    <span>1</span>
+                    <h3>La idea</h3>
+                    <p>Un proyecto de clase despierta las ganas de crear algo propio.</p>
+                </li>
+                <li>
+                    <span>2</span>
+                    <h3>El equipo</h3>
+                    <p>Fernanda, Lizbeth, Roseth y Camila unen sus especialidades.</p>
+                </li>
+                <li>
+                    <span>3</span>
+                    <h3>El estudio</h3>
+                    <p>Nace ZENKO STUDIO para convertir ideas en experiencias.</p>
+                </li>
+            </ol>
+
+            <!-- MISION Y VISION -->
+            <div class="mision-vision">
+
+                <article class="panel revelar">
+                    <img src="1.jpg" alt="Escritorio de edición de video">
+                    <div class="panel-texto">
+                        <h2>Misión</h2>
+                        <p>Crear soluciones de diseño multimedia originales y funcionales, que ayuden a personas y marcas a comunicar sus ideas con identidad, creatividad y calidad.</p>
                     </div>
-                    <a href="../../index.html" class="enlace-grupal-mini">← inicio grupal</a>
-                </div>
+                </article>
 
-                <div class="columna-texto-editorial anim-entrada delay-1">
-                    <p class="kicker-editorial">EL ARTE DE CREAR CON ALMA</p>
-                    <h2 class="titulo-editorial-con-sello">
-                        <span>LA MIRADA ES SU</span>
-                        <span class="sello-ovalado">firma</span>
-                    </h2>
-                    <p class="parrafo-editorial">
-                        Soy <strong>Fernanda León</strong>, estudiante de Diseño Multimedia y parte de
-                        <strong>ZENKO STUDIO</strong>. Me apasiona el arte y el diseño gráfico, especialmente
-                        construir piezas con identidad, sensibilidad estética y <em>narrativa visual</em>.
-                    </p>
-                    <p class="parrafo-editorial">
-                        Disfruto explorar la ilustración, la composición, el color y las distintas formas de
-                        expresión artística para dar vida a propuestas gráficas originales y con significado.
-                    </p>
-                    <div class="fila-btn-derecha">
-                        <a href="#habilidades" class="btn-editorial-rosa">Ver enfoque</a>
+                <article class="panel revelar" style="--retraso: 0.2s">
+                    <img src="3.jpg" alt="Selección de contenido en pantalla">
+                    <div class="panel-texto">
+                        <h2>Visión</h2>
+                        <p>Ser un estudio creativo reconocido en Ecuador por su innovación, su cercanía con los clientes y experiencias visuales que dejan huella.</p>
                     </div>
+                </article>
+
+            </div>
+
+            <!-- VALORES -->
+            <h2 class="titulo-valores revelar">Lo que nos mueve</h2>
+
+            <div class="valores">
+                <div class="valor revelar">
+                    <span>✦</span>
+                    <h3>Creatividad</h3>
+                    <p>Cada proyecto merece una idea propia.</p>
+                </div>
+                <div class="valor revelar" style="--retraso: 0.1s">
+                    <span>❖</span>
+                    <h3>Trabajo en equipo</h3>
+                    <p>Sumamos miradas para llegar más lejos.</p>
+                </div>
+                <div class="valor revelar" style="--retraso: 0.2s">
+                    <span>◎</span>
+                    <h3>Detalle</h3>
+                    <p>Cuidamos cada color, trazo y movimiento.</p>
+                </div>
+                <div class="valor revelar" style="--retraso: 0.3s">
+                    <span>➶</span>
+                    <h3>Innovación</h3>
+                    <p>Aprendemos y probamos cosas nuevas.</p>
                 </div>
             </div>
-        </section>
 
-        <!-- BLOQUE OSCURO: PROYECTOS -->
-        <section class="franja-oscura" id="proyectos-personales">
-            <div class="contenedor-editorial">
-                <div class="encabezado-oscuro">
-                    <h2 class="titulo-oscuro">PROYECTOS</h2>
-                    <p class="frase-lateral">
-                        Cada trazo y cada cuadro nacen de la paciencia, el ritmo visual y la intención creativa.
-                    </p>
-                </div>
+        </div>
 
-                <div class="grid-proyectos-editorial">
-                    <article class="card-editorial anim-entrada">
-                        <div class="media-editorial">
-                            <img src="../../zorro.png" alt="Identidad visual de ZENKO STUDIO">
-                        </div>
-                        <div class="pie-card-editorial">
-                            <h3>Dibujo y Arte</h3>
-                            <p>Identidad visual, piezas gráficas y estructura de presentación para el estudio.</p>
-                        </div>
-                    </article>
-
-                    <article class="card-editorial anim-entrada delay-1">
-                        <div class="media-editorial">
-                            <img src="../../Diseno-sin-titulo-25-1.jpg" alt="Concepto visual de diseño gráfico">
-                        </div>
-                        <div class="pie-card-editorial">
-                            <h3>Diseño Gráfico</h3>
-                            <p>Concepto visual y composición para una muestra de animación e ilustración.</p>
-                        </div>
-                    </article>
-
-                    <article class="card-editorial anim-entrada delay-2">
-                        <div class="media-editorial">
-                            <video controls muted loop playsinline preload="metadata">
-                                <source src="../../audio/Animacion promocional de fer ..mp4" type="video/mp4">
-                                Tu navegador no soporta la reproducción de video.
-                            </video>
-                        </div>
-                        <div class="pie-card-editorial">
-                            <h3>Animación</h3>
-                            <p>Estudios de color, bocetería digital y piezas visuales enfocadas en el ritmo.</p>
-                        </div>
-                    </article>
-
-                    <article class="card-editorial anim-entrada delay-3">
-                        <div class="media-editorial">
-                            <video controls muted loop playsinline preload="metadata">
-                                <source src="../../audio/Pista de carrera de Camila pinos.mp4" type="video/mp4">
-                                Tu navegador no soporta la reproducción de video.
-                            </video>
-                        </div>
-                        <div class="pie-card-editorial">
-                            <h3>Pieza Audiovisual</h3>
-                            <p>Exploración en movimiento, edición y composición visual dentro del estudio.</p>
-                        </div>
-                    </article>
-                </div>
+        <!-- CINTA ANIMADA -->
+        <div class="cinta" aria-hidden="true">
+            <div class="cinta-pista">
+                <div><span>Diseño gráfico</span><span>✦</span><span>Branding</span><span>✦</span><span>Animación</span><span>✦</span><span>Diseño web</span><span>✦</span></div>
+                <div><span>Diseño gráfico</span><span>✦</span><span>Branding</span><span>✦</span><span>Animación</span><span>✦</span><span>Diseño web</span><span>✦</span></div>
             </div>
-        </section>
+        </div>
 
-        <!-- BLOQUE ROSA EMPOLVADO: HABILIDADES Y ENFOQUE -->
-        <section class="franja-rosa" id="habilidades">
-            <div class="contenedor-editorial">
-                <div class="cabecera-centrada-editorial">
-                    <span class="kicker-editorial">ENFOQUE CREATIVO</span>
-                    <h2 class="titulo-centrado">FERNANDA LEÓN · HABILIDADES</h2>
-                </div>
+    </section>
 
-                <div class="grid-tres-editorial">
-                    <article class="caja-editorial">
-                        <span class="numero-editorial">01</span>
-                        <h3>Arte</h3>
-                        <p>Ilustración, bocetería, color y narrativa visual en cada pieza.</p>
-                    </article>
+    <!-- SERVICIOS -->
 
-                    <article class="caja-editorial">
-                        <span class="numero-editorial">02</span>
-                        <h3>Diseño gráfico</h3>
-                        <p>Identidad visual, composición, tipografía y piezas gráficas.</p>
-                    </article>
+    <section id="servicios">
 
-                    <article class="caja-editorial">
-                        <span class="numero-editorial">03</span>
-                        <h3>Animación</h3>
-                        <p>Movimiento, ritmo visual, secuencias y exploración audiovisual.</p>
-                    </article>
-                </div>
+        <h1>Nuestros servicios</h1>
+
+        <div class="contenedor">
+
+            <div class="tarjeta">
+                <img src="Diseno-sin-titulo-25-1.jpg" alt="Diseño gráfico">
+                <h2>Diseño gráfico</h2>
+                <p>Creación de piezas visuales y publicitarias.</p>
             </div>
-        </section>
 
-        <!-- BLOQUE CLARO: ESPACIO MULTIMEDIA -->
-        <section class="franja-clara" id="espacio-multimedia">
-            <div class="contenedor-editorial">
-                <div class="cabecera-centrada-editorial">
-                    <span class="kicker-editorial">SONIDO, VIDEO Y PROCESO</span>
-                    <h2 class="titulo-centrado">MI ESPACIO MULTIMEDIA</h2>
-                </div>
-
-                <div class="grid-tres-editorial">
-                    <article class="caja-editorial">
-                        <span class="numero-editorial">AUDIO</span>
-                        <h3>Atmósfera creativa · Estudio</h3>
-                        <p>Paisaje sonoro suave pensado para acompañar el proceso de ilustración y diseño.</p>
-                        <audio controls class="reproductor-audio" id="audio-estudio">
-                            <source src="../../audio/samuelfjohanns-uplifting-pad-texture-113842.mp3" type="audio/mpeg">
-                            Tu navegador no soporta el elemento de audio.
-                        </audio>
-                        <p class="estado-media" id="estado-audio">Listo para reproducir</p>
-                    </article>
-
-                    <article class="caja-editorial">
-                        <span class="numero-editorial">MOTION</span>
-                        <h3>Exploración en movimiento</h3>
-                        <p>Fragmento audiovisual con ritmo tipográfico, transiciones y narrativa visual.</p>
-                        <div class="marco-video-editorial">
-                            <video controls preload="metadata" id="video-muestra">
-                                <source src="../../audio/moda.mp4" type="video/mp4">
-                                Tu navegador no soporta el elemento de video.
-                            </video>
-                        </div>
-                    </article>
-
-                    <article class="caja-editorial">
-                        <span class="numero-editorial">PROCESO</span>
-                        <h3>Del boceto al color</h3>
-                        <p>Cada proyecto parte de la exploración manual, pruebas tipográficas y armonía cromática.</p>
-                        <ul class="lista-proceso-editorial">
-                            <li><strong>01. Bocetaje:</strong> Composición y estructura base.</li>
-                            <li><strong>02. Atmósfera:</strong> Selección de paleta y texturas.</li>
-                            <li><strong>03. Ritmo:</strong> Integración visual y sonora.</li>
-                        </ul>
-                    </article>
-                </div>
+            <div class="tarjeta">
+                <img src="ilustracion.jpg" alt="Branding">
+                <h2>Branding</h2>
+                <p>Diseño de marcas e identidad visual.</p>
             </div>
-        </section>
 
-        <!-- BLOQUE OSCURO: LABORATORIO GENERATIVO -->
-        <section class="franja-oscura" id="laboratorio-generativo">
-            <div class="contenedor-editorial">
-                <div class="cabecera-centrada-editorial clara-texto">
-                    <span class="kicker-editorial rosa-claro">CANVAS INTERACTIVO</span>
-                    <h2 class="titulo-oscuro centro">LABORATORIO GENERATIVO</h2>
-                    <p class="frase-centro">
-                        <em>Michi Geométrico · ZENKO STUDIO</em> — Composición generativa con círculos, líneas y paletas en movimiento.
-                    </p>
-                </div>
-
-                <div class="contenedor-generativo">
-                    <div class="marco-canvas">
-                        <canvas id="canvas-arte" width="720" height="440"></canvas>
-                    </div>
-
-                    <aside class="panel-controles-editorial">
-                        <h3>Panel creativo</h3>
-                        <p class="instruccion-generador">
-                            Cambia de paleta, pulsa <strong>Generar composición</strong> o <strong>Guardar PNG</strong>.
-                        </p>
-
-                        <div class="grupo-botones">
-                            <button type="button" class="btn-control activo-paleta" id="btn-paleta-1">Paleta 1</button>
-                            <button type="button" class="btn-control" id="btn-paleta-2">Paleta 2</button>
-                        </div>
-
-                        <button type="button" class="btn-accion-principal" id="btn-generar">Generar composición</button>
-                        <button type="button" class="btn-accion-secundaria" id="btn-guardar-png">Guardar PNG</button>
-                    </aside>
-                </div>
+            <div class="tarjeta">
+                <img src="audiovisual.jpg" alt="Animación">
+                <h2>Animación</h2>
+                <p>Creación de contenido audiovisual y animado.</p>
             </div>
-        </section>
 
-        <!-- BLOQUE ROSA EMPOLVADO: FORMULARIO DE CONTACTO -->
-        <section class="franja-rosa" id="contacto">
-            <div class="contenedor-editorial estrecho">
-                <div class="cabecera-centrada-editorial">
-                    <span class="kicker-editorial">COLABORACIONES</span>
-                    <h2 class="titulo-centrado">TRABAJEMOS JUNTOS</h2>
-                    <p class="frase-centro oscuro-texto">Déjame los detalles de tu idea o consulta creativa.</p>
-                </div>
+            <div class="tarjeta">
+                <img src="web.jpg" alt="Diseño web">
+                <h2>Diseño web</h2>
+                <p>Desarrollo de páginas y experiencias digitales.</p>
+            </div>
 
-                <form class="formulario-editorial" id="form-contacto" action="#" method="post">
-                    <div class="fila-dos">
-                        <div class="campo">
-                            <label for="nombre">NOMBRE</label>
-                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
-                        </div>
+        </div>
+
+    </section>
+
+    <!-- EQUIPO DE TRABAJO -->
+
+    <section id="equipo">
+
+        <h1>Nuestro equipo</h1>
+
+        <p>Conoce a las personas que forman parte de ZENKO STUDIO.</p>
+
+        <div class="contenedor">
+
+            <div class="tarjeta integrante">
+                <img src="fer.jpeg" alt="Fernanda León">
+                <h2>Fernanda León</h2>
+                <p>Diseño gráfico y multimedia.</p>
+                <a href="https://ferleon929-beep.github.io/Pagina-de-fer-personal/">Ver mi portafolio</a>
+            </div>
+
+            <div class="tarjeta integrante">
+                <img src="rroseth.jpeg" alt="Roseth Zumba">
+                <h2>Roseth Zumba</h2>
+                <p>Diseño e ilustración.</p>
+                <a href="https://sumbaroseth-a11y.github.io/mi-portafolio/">Ver mi portafolio</a>
+            </div>
 
             <div class="tarjeta integrante">
                 <img src="cami.jpg" alt="Camila Pinos">
                 <h2>Camila Pinos</h2>
                 <p>Animación y audiovisual.</p>
-                <a href="../zenkostudiogrupal/Integrantes/Camila/index.html">Ver mi portafolio</a>
+                <a href="https://ferleon929-beep.github.io/camilap/">Ver mi portafolio</a>
             </div>
 
-                    <div class="campo">
-                        <label for="proyecto">PROYECTO</label>
-                        <select id="proyecto" name="proyecto">
-                            <option value="">Seleccionar</option>
-                            <option value="diseno-grafico">Diseño gráfico</option>
-                            <option value="ilustracion">Ilustración</option>
-                            <option value="animacion">Animación / Multimedia</option>
-                            <option value="diseno-web">Diseño web</option>
-                        </select>
-                    </div>
-
-                    <div class="campo">
-                        <span class="etiqueta-grupo">MODALIDAD</span>
-                        <div class="opciones-radio">
-                            <label class="opcion-radio">
-                                <input type="radio" name="modalidad" value="remota">
-                                <span>Remota</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="modalidad" value="presencial">
-                                <span>Presencial</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="modalidad" value="cualquiera">
-                                <span>Cualquiera</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <div class="campo">
-                        <label for="mensaje">MENSAJE</label>
-                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntame tu idea..."></textarea>
-                    </div>
-
-                    <button type="submit" class="btn-enviar-editorial">
-                        <span>ENVIAR MENSAJE</span>
-                        <span aria-hidden="true">↗</span>
-                    </button>
-
-                    <p class="mensaje-confirmacion" id="mensaje-confirmacion" aria-live="polite"></p>
-                    <p class="nota-demo">Formulario demostrativo. No envía ni almacena datos. Utiliza información ficticia.</p>
-                </form>
+            <div class="tarjeta integrante">
+                <img src="liz.jpeg" alt="Lizbeth Campos">
+                <h2>Lizbeth Campos</h2>
+                <p>Diseño web y multimedia.</p>
+                <a href="https://lizbethvacacela07-dotcom.github.io/Pagi-Personal-Liz/">Ver mi portafolio</a>
             </div>
-        </section>
 
-    </main>
-
-    <!-- PIE DE PÁGINA EDITORIAL -->
-    <footer class="footer-editorial" id="pie-contacto">
-        <div class="contenedor-editorial centrado-pie">
-            <p class="marca-pie">FERNANDA LEÓN · ZENKO STUDIO</p>
-            <p class="texto-pie">Escríbeme directo a mi WhatsApp o sígueme en mis redes sociales.</p>
-
-            <div class="redes-sociales">
-                <a href="https://wa.me/593998855258" target="_blank" rel="noopener noreferrer" class="caja-red caja-whatsapp">
-                    <img src="../../image-Photoroom (93).png" alt="WhatsApp" class="icono-red-img">
-                    <span>0998855258</span>
-                </a>
-
-                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="caja-red">
-                    <img src="../../Instagram_icon.png" alt="Instagram" class="icono-red-img">
-                    <span>fer.leon_06</span>
-                </a>
-
-                <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="caja-red">
-                    <img src="../../tiktokvalido.jpg" alt="TikTok" class="icono-red-img">
-                    <span>ferleon</span>
-                </a>
-
-                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="caja-red">
-                    <img src="../../Logo_de_Facebook.png" alt="Facebook" class="icono-red-img">
-                    <span>Fernandaleon</span>
-                </a>
-
-                <a href="mailto:ferleon929@gmail.com" class="caja-red">
-                    <img src="../../images (5).jpg" alt="Correo electrónico" class="icono-red-img">
-                    <span>ferleon929@gmail.com</span>
-                </a>
-            </div>
         </div>
+
+    </section>
+
+    <!-- COMENTARIO -->
+
+    <section id="comentario">
+
+        <h1>Déjanos un comentario</h1>
+
+        <p>Nos encantaría conocer tu opinión sobre nuestro trabajo.</p>
+
+        <div class="caja-comentario">
+            <form action="#" method="post">
+                <label for="texto-comentario">Tu mensaje</label>
+                <textarea id="texto-comentario" name="comentario" rows="5" placeholder="Escribe aquí tu comentario..."></textarea>
+
+                <div class="acciones-comentario">
+                    <label for="archivo-comentario" class="btn-archivo">+ Adjuntar archivo</label>
+                    <input type="file" id="archivo-comentario" name="archivo" hidden>
+                    <span id="nombre-archivo">Ningún archivo seleccionado</span>
+                    <button type="submit" class="btn-enviar-comentario">Enviar comentario</button>
+                </div>
+            </form>
+        </div>
+
+    </section>
+
+    <!-- PIE DE PAGINA -->
+
+    <footer id="contacto">
+
+        <h2>ZENKO STUDIO</h2>
+
+        <p>Estudio creativo de Diseño Multimedia - 2026</p>
+
+        <div class="pie-contacto">
+            <a href="tel:+593953758646">Contacto: +593 953758646</a>
+            <a href="mailto:zenkostudio@gmail.com">Gmail: zenkostudio@gmail.com</a>
+
+            <a href="https://www.tiktok.com/@zenkostudio" target="_blank" rel="noopener noreferrer">
+                <img src="Instagram_icon.png" alt="TikTok" class="icono-red">
+                <span>@zenkostudio</span>
+            </a>
+
+            <a href="https://www.instagram.com/zenkostudio" target="_blank" rel="noopener noreferrer">
+                <img src="tiktokvalido.jpg" alt="Instagram" class="icono-red">
+                <span>@zenkostudio</span>
+            </a>
+
+            <a href="https://www.facebook.com/zenkostudio" target="_blank" rel="noopener noreferrer">
+                <img src="Logo_de_Facebook.png" alt="Facebook" class="icono-red">
+                <span>@zenkostudio</span>
+            </a>
+        </div>
+
     </footer>
 
-    <script src="fernanda.js"></script>
+    <!-- BOTON PARA VOLVER AL INICIO -->
+
+    <a href="#inicio" class="boton-subir" aria-label="Volver al inicio" title="Volver al inicio"></a>
+
+    <script src="programa.js"></script>
 
 </body>
 
 </html>
+
+>
+
