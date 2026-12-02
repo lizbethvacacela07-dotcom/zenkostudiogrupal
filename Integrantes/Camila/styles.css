@@ -391,10 +391,11 @@ footer {
   color: var(--text);
 }
 
-.footer-credit a {
-  color: var(--accent);
-  font-weight: 600;
+.footer-credit a.btn {
+  color: #ffffff;
   text-decoration: none;
+  display: inline-block;
+  margin-left: 0.4rem;
 }
 
 .footer-credit a:hover {
