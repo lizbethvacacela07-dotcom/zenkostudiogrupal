@@ -6,22 +6,22 @@ const camilaData = {
     {
       titulo: "Dibujo e Ilustración",
       descripcion: "Bocetación, línea, color y diseño de personajes con enfoque narrativo.",
-      imagen: "/imagenes/dibujo.jpg"
+      imagen: "imagenes/imagen 2.jpeg"
     },
     {
       titulo: "Fotografía",
       descripcion: "Composición, manejo de luz natural y artificial, y dirección visual.",
-      imagen: "/imagenes/fotografia.jpg"
+      imagen: "imagenes/fotografia.jpeg"
     },
     {
       titulo: "Animación",
       descripcion: "Principios de movimiento, timing, expresión y secuencias dinámicas.",
-      imagen: "/imagenes/animacion.jpg"
+      imagen: "imagenes/animacion video.mp4"
     },
     {
       titulo: "Blender (3D)",
       descripcion: "Modelado 3D, texturizado, iluminación de escenas y renders estilizados.",
-      imagen: "/imagenes/blender.jpg"
+      imagen: "imagenes/blender.jpeg"
     }
   ],
   proyectos: [
@@ -30,28 +30,28 @@ const camilaData = {
       nombre: "Efectos de luz",
       categoria: "Fotografía",
       descripcion: "Exploración visual de iluminaciones, reflejos y contrastes de luz.",
-      imagen: "/imagenes/efectos-de-luz.jpg"
+      imagen: "imagenes/luces.jpeg"
     },
     {
       id: 2,
       nombre: "Robot en Blender",
       categoria: "Blender",
       descripcion: "Modelado, texturizado y renderizado 3D de un robot en Blender.",
-      imagen: "/imagenes/robot-en-blender.jpg"
+      imagen: "imagenes/robot.jpeg"
     },
     {
       id: 3,
       nombre: "Diseños para productos",
       categoria: "Dibujo",
       descripcion: "Propuestas gráficas, ilustraciones y presentaciones para productos.",
-      imagen: "/imagenes/disenos-para-productos.jpg"
+      imagen: "imagenes/productos.jpeg"
     },
     {
       id: 4,
       nombre: "Collage con fotografías",
       categoria: "Animación",
       descripcion: "Composición creativa combinando fotografías, recortes y capas visuales.",
-      imagen: "/imagenes/collage-con-fotografias.jpg"
+      imagen: "imagenes/collage.jpeg"
     }
   ]
 };
